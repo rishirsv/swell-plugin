@@ -10,7 +10,10 @@
             "type": "oauth",
             "client": {
               "mode": "dcr"
-            }
+            },
+            "authorizationUrl": "https://wdmrywpjbibgjmmaenui.supabase.co/auth/v1/oauth/authorize",
+            "tokenUrl": "https://wdmrywpjbibgjmmaenui.supabase.co/auth/v1/oauth/token",
+            "registrationUrl": "https://wdmrywpjbibgjmmaenui.supabase.co/auth/v1/oauth/clients/register"
           }
         }
       }

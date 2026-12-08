@@ -1,17 +1,17 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "swell",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Look up your last workout, see what you lifted and draft a Plan to review and save in Swell.",
   "author": {
     "name": "Swell Labs",
     "url": "https://swellapp.app"
   },
-  "homepage": "https://swellapp.app",
+  "homepage": "https://swellapp.app/connect",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Swell app",
+        "displayName": "Swell",
         "shortDescription": "Your lifting log and Plans",
         "longDescription": "See what you lifted last time and what your current Plan calls for next. Ask Swell to compare recorded sets across workouts or draft a Plan around your schedule and equipment. Review the exercises, sets and loads before saving the Plan to your Swell account. Connect the account you sync with on iPhone. Training notes, meals and Apple Health readings stay on your phone.",
         "developerName": "Swell Labs",
@@ -22,7 +22,7 @@
           "Review current Plans",
           "Draft Plans for approval"
         ],
-        "websiteURL": "https://swellapp.app",
+        "websiteURL": "https://swellapp.app/connect",
         "supportURL": "https://swellapp.app/support",
         "privacyPolicyURL": "https://swellapp.app/privacy",
         "defaultPrompt": [
@@ -31,8 +31,11 @@
           "Draft a three-day Plan using dumbbells and a bench."
         ],
         "logo": "./assets/logo.png",
-        "composerIcon": "./assets/logo.png",
-        "termsOfServiceURL": "https://swellapp.app/terms"
+        "composerIcon": "./assets/connector.png",
+        "termsOfServiceURL": "https://swellapp.app/terms",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIconDark": "./assets/logo-dark.png",
+        "brandColor": "#1D59EF"
       },
       "review": {
         "test_cases": {
@@ -89,5 +92,12 @@
       }
     }
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/rishirsv/swell-plugin",
+  "keywords": [
+    "strength training",
+    "workouts",
+    "exercise",
+    "training plans"
+  ]
 }
