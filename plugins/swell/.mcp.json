@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "swell": {
+      "type": "http",
+      "url": "https://swellapp.app/api/mcp",
+      "oauth": {
+        "callbackPort": 8976
+      }
+    }
+  }
+}

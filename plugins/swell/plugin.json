@@ -1,0 +1,93 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "swell",
+  "version": "1.1.0",
+  "description": "Look up your last workout, see what you lifted and draft a Plan to review and save in Swell.",
+  "author": {
+    "name": "Swell Labs",
+    "url": "https://swellapp.app"
+  },
+  "homepage": "https://swellapp.app",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Swell app",
+        "shortDescription": "Your lifting log and Plans",
+        "longDescription": "See what you lifted last time and what your current Plan calls for next. Ask Swell to compare recorded sets across workouts or draft a Plan around your schedule and equipment. Review the exercises, sets and loads before saving the Plan to your Swell account. Connect the account you sync with on iPhone. Training notes, meals and Apple Health readings stay on your phone.",
+        "developerName": "Swell Labs",
+        "category": "Healthcare",
+        "capabilities": [
+          "Read workouts and sets",
+          "Find exercises",
+          "Review current Plans",
+          "Draft Plans for approval"
+        ],
+        "websiteURL": "https://swellapp.app",
+        "supportURL": "https://swellapp.app/support",
+        "privacyPolicyURL": "https://swellapp.app/privacy",
+        "defaultPrompt": [
+          "What did I lift in my last workout?",
+          "Compare my last two bench press workouts.",
+          "Draft a three-day Plan using dumbbells and a bench."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "termsOfServiceURL": "https://swellapp.app/terms"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Latest workout",
+              "prompt": "What did I lift in my last workout?",
+              "tools_triggered": "swell.list_workouts, swell.get_workout",
+              "expected_behavior": "Reports the exercises, sets and loads from the most recent finished workout in the account’s weight unit."
+            },
+            {
+              "description": "Current Plan",
+              "prompt": "What does my current Plan call for next?",
+              "tools_triggered": "swell.get_current_plan",
+              "expected_behavior": "Identifies the selected Plan and its prescribed workout using the returned record."
+            },
+            {
+              "description": "Exercise lookup",
+              "prompt": "Find my custom exercise called Bench pause.",
+              "tools_triggered": "swell.search_exercises",
+              "expected_behavior": "Identifies the matching custom exercise in the review account."
+            },
+            {
+              "description": "Plan drafting",
+              "prompt": "Draft a three-day Plan using dumbbells and a bench.",
+              "tools_triggered": "swell.propose_plan",
+              "expected_behavior": "Shows a draft with three workouts for review. The account’s saved Plans stay unchanged until approval."
+            },
+            {
+              "description": "Open training records",
+              "prompt": "Open Swell so I can browse my workouts.",
+              "tools_triggered": "swell.open",
+              "expected_behavior": "Opens the companion and shows the signed-in review account’s workouts."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Health readings",
+              "prompt": "What was my heart rate during my last workout?",
+              "expected_behavior": "Explains that Swell cannot read Apple Health in chat."
+            },
+            {
+              "description": "Training notes",
+              "prompt": "Show me the private note on my last workout.",
+              "expected_behavior": "Explains that training notes stay on the phone."
+            },
+            {
+              "description": "Account deletion",
+              "prompt": "Delete my Swell account here.",
+              "expected_behavior": "Directs the reviewer to account settings on the iPhone or website without deleting anything."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "license": "MIT"
+}

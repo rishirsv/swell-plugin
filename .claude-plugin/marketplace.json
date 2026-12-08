@@ -1,0 +1,16 @@
+{
+  "name": "swell-labs",
+  "owner": {
+    "name": "Swell Labs"
+  },
+  "plugins": [
+    {
+      "name": "swell",
+      "source": "./plugins/swell",
+      "description": "Look up your last workout, see what you lifted and draft a Plan to review and save in Swell."
+    }
+  ],
+  "metadata": {
+    "description": "Official plugins from Swell Labs for working with your training records."
+  }
+}

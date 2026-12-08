@@ -1,0 +1,16 @@
+{
+  "name": "swell",
+  "version": "1.1.0",
+  "description": "Look up your last workout, see what you lifted and draft a Plan to review and save in Swell.",
+  "author": {
+    "name": "Swell Labs",
+    "url": "https://swellapp.app"
+  },
+  "homepage": "https://swellapp.app",
+  "privacyPolicyUrl": "https://swellapp.app/privacy",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://swellapp.app/support#chat-apps",
+  "supportUrl": "https://swellapp.app/support",
+  "termsOfServiceUrl": "https://swellapp.app/terms"
+}
