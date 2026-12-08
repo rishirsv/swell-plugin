@@ -1,3 +1,5 @@
+<img src="plugins/swell/assets/logo.png" alt="Swell" width="88" height="88">
+
 # Swell for ChatGPT and Claude
 
 Look up your last workout, see what you lifted and draft a Plan to review and save in Swell. Swell connects to the account you use on iPhone. Training notes, meals and Apple Health readings stay on your phone.
