@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "swell",
-  "version": "1.2.0",
-  "description": "Look up your last workout, see what you lifted and draft a Plan to review and save in Swell.",
+  "version": "1.2.3",
+  "description": "Look up a lift, compare workouts or draft your next training plan in Swell.",
   "author": {
     "name": "Swell Labs",
     "url": "https://swellapp.app"
@@ -12,29 +12,30 @@
     "com.openai": {
       "interface": {
         "displayName": "Swell",
-        "shortDescription": "Your lifting log and Plans",
-        "longDescription": "See what you lifted last time and what your current Plan calls for next. Ask Swell to compare recorded sets across workouts or draft a Plan around your schedule and equipment. Review the exercises, sets and loads before saving the Plan to your Swell account. Connect the account you sync with on iPhone. Training notes, meals and Apple Health readings stay on your phone.",
+        "shortDescription": "Compare lifts, plan workouts",
+        "longDescription": "“What did I bench last Tuesday?” Check the weight and reps for each set, compare workouts or see what’s next in your plan. Draft a plan around your schedule and equipment. You review it before saving it to Swell.\n\nSwell reads the workouts and plans you sync from your iPhone. Training notes, meals and Apple Health readings stay on your iPhone.",
         "developerName": "Swell Labs",
         "category": "Healthcare",
         "capabilities": [
-          "Read workouts and sets",
+          "Look up sets and reps",
+          "Compare workouts",
           "Find exercises",
-          "Review current Plans",
-          "Draft Plans for approval"
+          "Review your plan",
+          "Draft a plan"
         ],
         "websiteURL": "https://swellapp.app/connect",
         "supportURL": "https://swellapp.app/support",
         "privacyPolicyURL": "https://swellapp.app/privacy",
         "defaultPrompt": [
-          "What did I lift in my last workout?",
-          "Compare my last two bench press workouts.",
-          "Draft a three-day Plan using dumbbells and a bench."
+          "What did I lift last time?",
+          "Compare my last two bench workouts.",
+          "Draft a 3-day plan with dumbbells."
         ],
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/connector.png",
         "termsOfServiceURL": "https://swellapp.app/terms",
-        "logoDark": "./assets/logo-dark.png",
-        "composerIconDark": "./assets/logo-dark.png",
+        "logoDark": "./assets/logo.png",
+        "composerIconDark": "./assets/connector.png",
         "brandColor": "#1D59EF"
       },
       "review": {

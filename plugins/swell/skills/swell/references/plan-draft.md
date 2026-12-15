@@ -3,7 +3,7 @@
 When the person asks for a Plan or a change to one, draft it with `swell.propose_plan`. Swell
 shows the draft to the person as a plan they can edit. It saves nothing.
 
-1. Find every exercise with `swell.search_exercises`, and use the `id` and `tracking_type` it
+1. Find every exercise with `swell.search_exercises`, and use the `id` and `tracking_profile` it
    returns. Never guess an exercise ID.
 2. Call `swell.propose_plan` with the draft. For a new Plan, leave `plan_id` out.
 3. To change a saved Plan, start from the `draft` that `swell.get_plan` returns and pass its
@@ -26,7 +26,7 @@ workout: { id?: string, name: string, exercises: exercise[] }
 exercise: { id?: string, exercise: string, note?: string, superset?: string, superset_position?: 1 | 2 (with superset), sets: sets[] }
 sets: { count: integer >= 1, ids?: string[], kind?: "working" | "warmup" | "drop" | "myo", load?: number or [min, max], reps?: integer or [min, max], seconds?: number or [min, max], meters?: integer or [min, max], rir?: integer, rest_seconds?: integer, amrap?: boolean, variant?: "standard" | "distance_led" | "duration_led" | "distance_with_time_goal", note?: string }
 
-The values a set may give, by its exercise's tracking_type. Give at least one, unless the type says an amrap set may
+The values a set may give, by its exercise's tracking_profile. Give at least one, unless the type says an amrap set may
 give none. rir only where listed, never on a warm-up:
 weight_reps: load, reps; rir 0 to 10; an amrap set may give none
 reps_only: reps; rir 0 to 10; an amrap set may give none

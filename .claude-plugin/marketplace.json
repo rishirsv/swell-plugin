@@ -7,7 +7,7 @@
     {
       "name": "swell",
       "source": "./plugins/swell",
-      "description": "Look up your last workout, see what you lifted and draft a Plan to review and save in Swell."
+      "description": "Look up a lift, compare workouts or draft your next training plan in Swell."
     }
   ],
   "metadata": {

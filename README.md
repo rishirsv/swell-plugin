@@ -2,7 +2,7 @@
 
 # Swell for ChatGPT and Claude
 
-Look up your last workout, see what you lifted and draft a Plan to review and save in Swell. Swell connects to the account you use on iPhone. Training notes, meals and Apple Health readings stay on your phone.
+Look up a lift, compare workouts or draft your next training plan in Swell. You review the plan before saving it to the account you use on iPhone. Training notes, meals and Apple Health readings stay on your phone.
 
 [Copy the install prompt](https://swellapp.app/connect) · [Connect by hand](https://swellapp.app/support#chat-apps) · [Download the plugin](https://github.com/rishirsv/swell-plugin/releases/latest/download/swell.zip)
 
@@ -19,7 +19,7 @@ claude plugin install swell@swell-labs
 
 Add the hosted server at `https://swellapp.app/api/mcp` as a custom connector and choose OAuth. Leave the client credentials blank for dynamic registration. Follow the [client instructions](https://swellapp.app/support#chat-apps) for the approval steps. A workspace administrator may need to enable custom connectors.
 
-Try “What did I lift in my last workout?” or “Draft a three-day Plan using dumbbells and a bench.”
+Try “What did I bench last Tuesday?” or “Draft a 3-day plan with dumbbells.”
 
 ## License and artwork
 
