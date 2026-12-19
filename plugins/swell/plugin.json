@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "swell",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Look up a lift, compare workouts or draft your next training plan in Swell.",
   "author": {
     "name": "Swell Labs",
@@ -34,8 +34,8 @@
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/connector.png",
         "termsOfServiceURL": "https://swellapp.app/terms",
-        "logoDark": "./assets/logo.png",
-        "composerIconDark": "./assets/connector.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIconDark": "./assets/connector-dark.png",
         "brandColor": "#1D59EF"
       },
       "review": {
