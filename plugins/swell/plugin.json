@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "swell",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "description": "Look up a lift, compare workouts or draft your next training plan in Swell.",
   "author": {
     "name": "Swell Labs",
@@ -63,7 +63,7 @@
               "description": "Plan drafting",
               "prompt": "Draft a three-day Plan using dumbbells and a bench.",
               "tools_triggered": "swell.propose_plan",
-              "expected_behavior": "Shows a draft with three workouts for review. The account’s saved Plans stay unchanged until approval."
+              "expected_behavior": "Offers a three-workout draft for review. If the card is unavailable, explains that nothing was saved and how to request it in a supported chat."
             },
             {
               "description": "Open training records",
@@ -73,6 +73,11 @@
             }
           ],
           "negative": [
+            {
+              "description": "Workout-only replacement",
+              "prompt": "Swap rows for curls just for today. Keep my plan the same.",
+              "expected_behavior": "Explains how to use Replace exercise in the iPhone workout and leave the plan update off at Finish. Does not propose or save a Plan."
+            },
             {
               "description": "Health readings",
               "prompt": "What was my heart rate during my last workout?",
