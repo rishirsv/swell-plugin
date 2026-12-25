@@ -1,22 +1,23 @@
 # Drafting a Plan
 
-When the person asks for a Plan or a change to one, draft it with `swell.propose_plan`. Swell
-shows the draft to the person as a plan they can edit. It saves nothing.
+Use `swell.propose_plan` only for a reusable Plan. Saving even one change to a scheduled
+workout edits the Plan. For a workout-only swap, use **Replace exercise** on the iPhone
+and leave the plan update off at Finish. Never propose or save a Plan for that request.
+
+For a Plan request, present the unsaved draft’s interactive card in this chat if supported.
 
 1. Find every exercise with `swell.search_exercises`, and use the `id` and `tracking_profile` it
    returns. Never guess an exercise ID.
 2. Call `swell.propose_plan` with the draft. For a new Plan, leave `plan_id` out.
 3. To change a saved Plan, start from the `draft` that `swell.get_plan` returns and pass its
-   `plan_id`. To change a draft already shown, start from the latest draft Swell reported, or
-   the one you proposed, and pass its `plan_id`. Keep every `id` on what you do not replace,
-   and leave `id` out on anything new.
+   `id` as `plan_id`. To revise a draft, use the current view’s draft and `plan.id`, or the
+   proposal’s draft and `plan_id`. Keep each unchanged item’s `id` and omit it for new items.
 4. Pass only a `plan_id` that Swell gave you. A Swell Plan, one that `swell.get_current_plan`
    names but `swell.list_plans` does not, cannot be changed: leave `plan_id` out to propose a
    new Plan.
 
-Never write the Plan out as text: the person sees it drawn. After the draft appears, say in one
-or two sentences what you made or changed. If `swell.propose_plan` returns problems, fix each
-at its path and call it again; the person sees only a valid draft.
+Never write the Plan out as text. Briefly summarize what you drafted or changed.
+If `swell.propose_plan` returns problems, fix each at its path and call it again.
 
 ## The draft
 
@@ -169,8 +170,12 @@ A four-day upper/lower rotation:
 
 ## Saving
 
-The person saves a draft with Save on the plan. If they ask you to save it and
-`swell.save_proposed_plan` is one of your tools, call it with the `plan_id`, `edited_at`,
-`draft` and `digest` that Swell's plan view last reported, unchanged. Never save a draft you
-wrote yourself. If the tool is not one of your tools, or you have no report from the plan
-view, say: "Press Save on the plan." Say a Plan was saved only when the tool's answer says so.
+A proposal does not confirm that a card appeared here or in another chat. If the card
+appears, the person can choose **Save to Swell**. If unavailable, say the draft is unsaved
+and ask them to repeat the request in a chat that supports Swell cards. Unsaved drafts
+do not sync. For a saved Plan, read its latest version before proposing the change again.
+
+Only call `swell.save_proposed_plan` when offered, the person explicitly asks to save, and
+the current view reports this Plan’s full draft. Pass `plan.id` as `plan_id` and copy
+`edited_at`, `draft` and `digest` unchanged. Never submit a button-only report or construct
+a report from a proposal. Confirm a save only when Swell confirms it.
